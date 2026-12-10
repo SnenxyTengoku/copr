@@ -3,7 +3,7 @@
 %global             debug_package %{nil}
 
 Name:               zen-twilight
-Version:            1.26t.20261209112703
+Version:            1.27t.20261209114152
 Release:            1%{?dist}
 Summary:            Zen Browser (Twilight)
 
